@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ambient Shadow Layer under Wallet & Coin -->
+    <path
+        android:fillColor="#3D001F18"
+        android:pathData="M35,47 L73,47 C78,47 82,51 82,56 L82,72 C82,77 78,81 73,81 L35,81 C30,81 26,77 26,72 L26,56 C26,51 30,47 35,47 Z" />
+    <path
+        android:fillColor="#3D001F18"
+        android:pathData="M43,35 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+
+    <!-- Card peeking behind wallet -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M57,29 L72,29 C74.2,29 76,30.8 76,33 L76,51 L53,51 L53,33 C53,30.8 54.8,29 57,29 Z" />
+    <!-- Card magnetic/accent strip -->
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M53,33 L76,33 L76,38 L53,38 Z" />
+
+    <!-- Coin Body (Slate White) -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M43,34 m-14.5,0 a14.5,14.5 0 1,0 29,0 a14.5,14.5 0 1,0 -29,0" />
+
+    <!-- Coin Inner Rim (Slate Medium stroke) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.6"
+        android:pathData="M43,34 m-11.5,0 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0" />
+
+    <!-- Coin Dollar Symbol ($) in Emerald Deep Teal -->
+    <!-- Vertical Bar -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#004D40"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M43,26.5 L43,41.5" />
+    <!-- S-Curve -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#004D40"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M46.8,29.5 C41,28 40,32.5 43,34 C46,35.5 45,40 39.2,38.5" />
+
+    <!-- Main Wallet Body (Slate White) -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M35,44 L73,44 C78,44 82,48 82,53 L82,69 C82,74 78,78 73,78 L35,78 C30,78 26,74 26,69 L26,53 C26,48 30,44 35,44 Z" />
+
+    <!-- Wallet Opening Slot Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1"
+        android:pathData="M26,44 L82,44" />
+
+    <!-- Wallet Pocket Flap (Slate Light) -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,49 L73,49 C82,49 82,73 73,73 L54,73 Z" />
+
+    <!-- Flap Inner Shadow/Divider Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.5"
+        android:pathData="M54,49 L54,73" />
+
+    <!-- Wallet Metallic Clasp Button -->
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M72,61 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path
+        android:fillColor="#1DE9B6"
+        android:pathData="M72,61 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

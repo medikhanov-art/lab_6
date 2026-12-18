@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Учёт личных расходов</string>
+    <string name="top_bar_title">Учёт личных расходов</string>
+    <string name="summary_total_label">Итого расходов</string>
+    <string name="summary_all_categories">Все категории</string>
+    <string name="summary_filter_prefix">Фильтр: %1$s</string>
+    <string name="summary_records_count">Записей: %1$d</string>
+    <string name="filter_section_title">Фильтр по категориям</string>
+    <string name="filter_all">Все</string>
+    <string name="form_title">Добавить новый расход</string>
+    <string name="input_title_label">Название</string>
+    <string name="input_title_placeholder">Например: Обед, Автобус&#8230;</string>
+    <string name="input_amount_label">Сумма (сом)</string>
+    <string name="input_amount_placeholder">0.00</string>
+    <string name="input_category_label">Категория</string>
+    <string name="add_button_text">Добавить</string>
+    <string name="list_section_title">Список расходов</string>
+    <string name="empty_state_title">Расходов не найдено</string>
+    <string name="empty_state_subtitle">Список расходов пуст. Добавьте первый расход выше.</string>
+    <string name="empty_state_filtered_subtitle">В категории «%1$s» пока нет расходов. Добавьте запись или выберите другой фильтр.</string>
+    <string name="delete_expense_cd">Удалить расход</string>
+    <string name="delete_expense_item_cd">Удалить расход: %1$s</string>
+    <string name="title_empty_error">Название не может быть пустым</string>
+    <string name="amount_invalid_error">Сумма должна быть положительным числом</string>
+</resources>
